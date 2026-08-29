@@ -1,0 +1,446 @@
+[
+  {
+    "id": 1,
+    "manufacturer": "Tata",
+    "model": "SIGNA 4023.S",
+    "image": "/images/trucks/tata/signa-4023-s.png"
+  },
+  {
+    "id": 2,
+    "manufacturer": "Tata",
+    "model": "PRIMA 2832.K SRT",
+    "image": "/images/trucks/tata/prima-2832-k-srt.png"
+  },
+  {
+    "id": 3,
+    "manufacturer": "Tata",
+    "model": "SIGNA 2832.K/.TK SRT",
+    "image": "/images/trucks/tata/signa-2832-k-tk-srt.png"
+  },
+  {
+    "id": 4,
+    "manufacturer": "Tata",
+    "model": "PRIMA 3532.K REPTO",
+    "image": "/images/trucks/tata/prima-3532-k-repto.png"
+  },
+  {
+    "id": 5,
+    "manufacturer": "Tata",
+    "model": "SIGNA 5521.S 4X2",
+    "image": "/images/trucks/tata/signa-5521-s-4x2.png"
+  },
+  {
+    "id": 6,
+    "manufacturer": "Tata",
+    "model": "LPT/SIGNA 3523.T",
+    "image": "/images/trucks/tata/lpt-signa-3523-t.png"
+  },
+  {
+    "id": 7,
+    "manufacturer": "Tata",
+    "model": "Prima E.28K 6X4 TIPPER",
+    "image": "/images/trucks/tata/prima-e-28k-6x4-tipper.png"
+  },
+  {
+    "id": 8,
+    "manufacturer": "Tata",
+    "model": "LPT/SIGNA 3123.T",
+    "image": "/images/trucks/tata/lpt-signa-3123-t.png"
+  },
+  {
+    "id": 9,
+    "manufacturer": "Tata",
+    "model": "LPT/SIGNA 3521.T",
+    "image": "/images/trucks/tata/lpt-signa-3521-t.png"
+  },
+  {
+    "id": 10,
+    "manufacturer": "Tata",
+    "model": "PRIMA 3532.K/.TK SRT",
+    "image": "/images/trucks/tata/prima-3532-k-tk-srt.png"
+  },
+  {
+    "id": 11,
+    "manufacturer": "Tata",
+    "model": "LPT/SIGNA/PRIMA 4832.T",
+    "image": "/images/trucks/tata/lpt-signa-prima-4832-t.png"
+  },
+  {
+    "id": 12,
+    "manufacturer": "Tata",
+    "model": "SIGNA 2820.K CNG",
+    "image": "/images/trucks/tata/signa-2820-k-cng.png"
+  },
+  {
+    "id": 13,
+    "manufacturer": "Tata",
+    "model": "ULTRA T.6",
+    "image": "/images/trucks/tata/ultra-t-6.webp"
+  },
+  {
+    "id": 14,
+    "manufacturer": "Tata",
+    "model": "LPT GOLD 710",
+    "image": "/images/trucks/tata/lpt-gold-710.jpg"
+  },
+  {
+    "id": 15,
+    "manufacturer": "Tata",
+    "model": "Azura 710",
+    "image": "/images/trucks/tata/azura-710.jpg"
+  },
+  {
+    "id": 16,
+    "manufacturer": "Tata",
+    "model": "LPT 710",
+    "image": "/images/trucks/tata/lpt-710.jpg"
+  },
+  {
+    "id": 17,
+    "manufacturer": "Tata",
+    "model": "ULTRA T.7",
+    "image": "/images/trucks/tata/ultra-t-7.png"
+  },
+  {
+    "id": 18,
+    "manufacturer": "Tata",
+    "model": "LPT 712",
+    "image": "/images/trucks/tata/lpt-712.jpg"
+  },
+  {
+    "id": 19,
+    "manufacturer": "Tata",
+    "model": "LPT 709G",
+    "image": "/images/trucks/tata/lpt-709g.jpg"
+  },
+  {
+    "id": 20,
+    "manufacturer": "Tata",
+    "model": "Ultra E.7",
+    "image": "/images/trucks/tata/ultra-e-7.jpg"
+  },
+  {
+    "id": 21,
+    "manufacturer": "Tata",
+    "model": "ULTRA T.9",
+    "image": "/images/trucks/tata/ultra-t-9.jpg"
+  },
+  {
+    "id": 22,
+    "manufacturer": "Tata",
+    "model": "LPT 912",
+    "image": "/images/trucks/tata/lpt-912.jpg"
+  },
+  {
+    "id": 23,
+    "manufacturer": "Tata",
+    "model": "ULTRA E.9",
+    "image": "/images/trucks/tata/ultra-e-9.jpg"
+  },
+  {
+    "id": 24,
+    "manufacturer": "Tata",
+    "model": "LPT 1009G",
+    "image": "/images/trucks/tata/lpt-1009g.jpg"
+  },
+  {
+    "id": 25,
+    "manufacturer": "Tata",
+    "model": "LPT 1012",
+    "image": "/images/trucks/tata/lpt-1012.jpg"
+  },
+  {
+    "id": 26,
+    "manufacturer": "Tata",
+    "model": "ULTRA T.11",
+    "image": "/images/trucks/tata/ultra-t-11.png"
+  },
+  {
+    "id": 27,
+    "manufacturer": "Tata",
+    "model": "LPT 1109G",
+    "image": "/images/trucks/tata/lpt-1109g.png"
+  },
+  {
+    "id": 28,
+    "manufacturer": "Tata",
+    "model": "LPT 1112",
+    "image": "/images/trucks/tata/lpt-1112.jpg"
+  },
+  {
+    "id": 29,
+    "manufacturer": "Tata",
+    "model": "Ultra E.12",
+    "image": "/images/trucks/tata/ultra-e-12.jpg"
+  },
+  {
+    "id": 30,
+    "manufacturer": "Tata",
+    "model": "LPT 1212",
+    "image": "/images/trucks/tata/lpt-1212.jpg"
+  },
+  {
+    "id": 31,
+    "manufacturer": "Tata",
+    "model": "LPT 1216",
+    "image": "/images/trucks/tata/lpt-1216.jpg"
+  },
+  {
+    "id": 32,
+    "manufacturer": "Tata",
+    "model": "Azura 1212",
+    "image": "/images/trucks/tata/azura-1212.jpg"
+  },
+  {
+    "id": 33,
+    "manufacturer": "Tata",
+    "model": "LPK 1416",
+    "image": "/images/trucks/tata/lpk-1416.jpg"
+  },
+  {
+    "id": 34,
+    "manufacturer": "Tata",
+    "model": "LPT 1416",
+    "image": "/images/trucks/tata/lpt-1416.png"
+  },
+  {
+    "id": 35,
+    "manufacturer": "Tata",
+    "model": "ULTRA K.14",
+    "image": "/images/trucks/tata/ultra-k-14.jpg"
+  },
+  {
+    "id": 36,
+    "manufacturer": "Tata",
+    "model": "ULTRA T.16",
+    "image": "/images/trucks/tata/ultra-t-16.jpg"
+  },
+  {
+    "id": 37,
+    "manufacturer": "Tata",
+    "model": "LPT 1616",
+    "image": "/images/trucks/tata/lpt-1616.jpg"
+  },
+  {
+    "id": 38,
+    "manufacturer": "Tata",
+    "model": "LPT 1612G",
+    "image": "/images/trucks/tata/lpt-1612g.jpg"
+  },
+  {
+    "id": 39,
+    "manufacturer": "Tata",
+    "model": "ULTRA T.18",
+    "image": "/images/trucks/tata/ultra-t-18.jpg"
+  },
+  {
+    "id": 40,
+    "manufacturer": "Tata",
+    "model": "LPT 1816",
+    "image": "/images/trucks/tata/lpt-1816.jpg"
+  },
+  {
+    "id": 41,
+    "manufacturer": "Tata",
+    "model": "LPT 1916",
+    "image": "/images/trucks/tata/lpt-1916.png"
+  },
+  {
+    "id": 42,
+    "manufacturer": "Tata",
+    "model": "Azura 1918",
+    "image": "/images/trucks/tata/azura-1918.jpg"
+  },
+  {
+    "id": 43,
+    "manufacturer": "Tata",
+    "model": "ULTRA T.19",
+    "image": "/images/trucks/tata/ultra-t-19.jpg"
+  },
+  {
+    "id": 44,
+    "manufacturer": "Tata",
+    "model": "SIGNA 1923.K",
+    "image": "/images/trucks/tata/signa-1923-k.jpg"
+  },
+  {
+    "id": 45,
+    "manufacturer": "Tata",
+    "model": "PRIMA 2832.K REPTO",
+    "image": "/images/trucks/tata/prima-2832-k-repto.png"
+  },
+  {
+    "id": 46,
+    "manufacturer": "Tata",
+    "model": "SIGNA 2830.K 8 Cum REPTO RMC",
+    "image": "/images/trucks/tata/signa-2830-k-8-cum-repto-rmc.png"
+  },
+  {
+    "id": 47,
+    "manufacturer": "Tata",
+    "model": "LPT/SIGNA 2823.T",
+    "image": "/images/trucks/tata/lpt-signa-2823-t.jpg"
+  },
+  {
+    "id": 48,
+    "manufacturer": "Tata",
+    "model": "PRIMA 2830.K REPTO",
+    "image": "/images/trucks/tata/prima-2830-k-repto.jpg"
+  },
+  {
+    "id": 49,
+    "manufacturer": "Tata",
+    "model": "PRIMA 2830.K HRT",
+    "image": "/images/trucks/tata/prima-2830-k-hrt.jpeg"
+  },
+  {
+    "id": 50,
+    "manufacturer": "Tata",
+    "model": "LPT/SIGNA 2821.T",
+    "image": "/images/trucks/tata/lpt-signa-2821-t.jpg"
+  },
+  {
+    "id": 51,
+    "manufacturer": "Tata",
+    "model": "Prima E. 28K",
+    "image": "/images/trucks/tata/prima-e-28k.jpg"
+  },
+  {
+    "id": 52,
+    "manufacturer": "Tata",
+    "model": "LPK 2821.K RMC",
+    "image": "/images/trucks/tata/lpk-2821-k-rmc.png"
+  },
+  {
+    "id": 53,
+    "manufacturer": "Tata",
+    "model": "PRIMA 2830.K SRT",
+    "image": "/images/trucks/tata/prima-2830-k-srt.png"
+  },
+  {
+    "id": 54,
+    "manufacturer": "Tata",
+    "model": "LPT 3023 / SIGNA 3023.T",
+    "image": "/images/trucks/tata/lpt-3023-signa-3023-t.jpg"
+  },
+  {
+    "id": 55,
+    "manufacturer": "Tata",
+    "model": "LPT/SIGNA 3125.T",
+    "image": "/images/trucks/tata/lpt-signa-3125-t.jpg"
+  },
+  {
+    "id": 56,
+    "manufacturer": "Tata",
+    "model": "PRIMA 3530.K HRT",
+    "image": "/images/trucks/tata/prima-3530-k-hrt.jpg"
+  },
+  {
+    "id": 57,
+    "manufacturer": "Tata",
+    "model": "PRIMA 3530.K SRT",
+    "image": "/images/trucks/tata/prima-3530-k-srt.jpg"
+  },
+  {
+    "id": 58,
+    "manufacturer": "Tata",
+    "model": "Prima 3530.K LNG",
+    "image": "/images/trucks/tata/prima-3530-k-lng.png"
+  },
+  {
+    "id": 59,
+    "manufacturer": "Tata",
+    "model": "LPT/SIGNA 3525.T",
+    "image": "/images/trucks/tata/lpt-signa-3525-t.jpg"
+  },
+  {
+    "id": 60,
+    "manufacturer": "Tata",
+    "model": "LPT 3725 / SIGNA 3725.T",
+    "image": "/images/trucks/tata/lpt-3725-signa-3725-t.jpg"
+  },
+  {
+    "id": 61,
+    "manufacturer": "Tata",
+    "model": "SIGNA 4021.S",
+    "image": "/images/trucks/tata/signa-4021-s.jpg"
+  },
+  {
+    "id": 62,
+    "manufacturer": "Tata",
+    "model": "SIGNA 4025.S",
+    "image": "/images/trucks/tata/signa-4025-s.jpg"
+  },
+  {
+    "id": 63,
+    "manufacturer": "Tata",
+    "model": "LPT/SIGNA 4225.T",
+    "image": "/images/trucks/tata/lpt-signa-4225-t.jpg"
+  },
+  {
+    "id": 64,
+    "manufacturer": "Tata",
+    "model": "LPT 4425 / SIGNA 4425.T",
+    "image": "/images/trucks/tata/lpt-4425-signa-4425-t.jpg"
+  },
+  {
+    "id": 65,
+    "manufacturer": "Tata",
+    "model": "SIGNA 4623.S",
+    "image": "/images/trucks/tata/signa-4623-s.jpg"
+  },
+  {
+    "id": 66,
+    "manufacturer": "Tata",
+    "model": "SIGNA 4830.TK. FBV",
+    "image": "/images/trucks/tata/signa-4830-tk-fbv.jpg"
+  },
+  {
+    "id": 67,
+    "manufacturer": "Tata",
+    "model": "SIGNA 4830.T",
+    "image": "/images/trucks/tata/signa-4830-t.jpg"
+  },
+  {
+    "id": 68,
+    "manufacturer": "Tata",
+    "model": "LPT 4932 / SIGNA 4932.T",
+    "image": "/images/trucks/tata/lpt-4932-signa-4932-t.jpg"
+  },
+  {
+    "id": 69,
+    "manufacturer": "Tata",
+    "model": "SIGNA 4930.T",
+    "image": "/images/trucks/tata/signa-4930-t.jpg"
+  },
+  {
+    "id": 70,
+    "manufacturer": "Tata",
+    "model": "SIGNA/PRIMA 5532.S 4X2",
+    "image": "/images/trucks/tata/signa-prima-5532-s-4x2.jpg"
+  },
+  {
+    "id": 71,
+    "manufacturer": "Tata",
+    "model": "PRIMA 5530.S 4X2 LNG",
+    "image": "/images/trucks/tata/prima-5530-s-4x2-lng.png"
+  },
+  {
+    "id": 72,
+    "manufacturer": "Tata",
+    "model": "SIGNA/PRIMA 5532.S 6X2",
+    "image": "/images/trucks/tata/signa-prima-5532-s-6x2.jpg"
+  },
+  {
+    "id": 73,
+    "manufacturer": "Tata",
+    "model": "PRIMA E.55S 4X2 TRACTOR",
+    "image": "/images/trucks/tata/prima-e-55s-4x2-tractor.jpg"
+  },
+  {
+    "id": 74,
+    "manufacturer": "Tata",
+    "model": "SIGNA 5530.S",
+    "image": "/images/trucks/tata/signa-5530-s.jpg"
+  }
+]
