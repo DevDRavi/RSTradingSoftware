@@ -6,15 +6,21 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
-    "fetch-data": "node scripts/fetch-and-store-sqlite.js"
+    "start": "next start"
+  },
+  "engines": {
+    "node": ">=22.5.0"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.8",
     "@react-three/fiber": "^9.7.0",
-    "next": "15.3.2",
+    "next": "^15.5.24",
     "react": "19.0.0",
     "react-dom": "19.0.0",
     "three": "^0.185.1"
+  },
+  "overrides": {
+    "postcss": "^8.5.26",
+    "sharp": "^0.35.4"
   }
 }
